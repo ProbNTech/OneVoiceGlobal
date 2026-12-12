@@ -12,8 +12,9 @@
  * Contact details: the brief's CONTACT US block gives the labels (Address,
  * Telephone, Email, Website) with no values, and names four social platforms
  * without links. The address, telephone and email were supplied by the user
- * on 30 October 2026 as interim details, and the Instagram, LinkedIn and
- * Facebook links on 14 November 2026. The website stays blank until the
+ * on 30 October 2026 as interim details, and the LinkedIn and Facebook links
+ * on 14 November 2026 (an Instagram link supplied then was removed on 12
+ * December 2026). The website stays blank until the
  * client gives it, and empty values are simply not rendered.
  */
 
@@ -264,7 +265,9 @@ export const contact = {
   website: "https://onevoiceglobal.org.uk/",
   /* Links supplied by the user on 14 November 2026. The brief also names
      YouTube, but no account has been given, so it is left out: only platforms
-     with a link are shown. Add it back here, with its link, if one arrives. */
+     with a link are shown. Add it back here, with its link, if one arrives.
+     The Instagram account was removed at the user's request on 12 December
+     2026; add it back here only if they ask. */
   social: [
     {
       platform: "linkedin",
@@ -272,7 +275,6 @@ export const contact = {
       href: "https://www.linkedin.com/in/onevoice-global-foundation-18981844b/",
     },
     { platform: "facebook", label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596220752927" },
-    { platform: "instagram", label: "Instagram", href: "https://www.instagram.com/onevoiceglobalfoundation/" },
   ] satisfies { platform: SocialPlatform; label: string; href: string }[],
 };
 
